@@ -1,0 +1,5 @@
+pandas
+openpyxl
+lxml
+tkinterdnd2
+pyinstaller
